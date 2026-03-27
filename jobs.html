@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CareerPath | Jobs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="jobs-p">
+   <nav class="navbar">
+    <div class="logo">
+        <i class="fas fa-university"></i>
+        <span>CareerPath</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="jobs.html" class="active">Jobs</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-auth">
+        <a href="#" class="reg-cv">Register your CV</a>
+        <a href="signin.html" class="btn-signin">Sign In</a>
+    </div>
+</nav>
+
+
+    <section class="search-hero">
+        <h1>Search For Your Next Best Opportunity</h1>
+        <div class="search-bar-container">
+            <div class="search-input">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Job title or company">
+            </div>
+            <button class="btn-search">Search</button>
+        </div>
+    </section>
+
+    <div class="jobs-layout">
+        
+        <aside class="filter-sidebar">
+            <div class="filter-group">
+                <h4>Job Category</h4>
+                <label><input type="checkbox"> Design</label>
+                <label><input type="checkbox"> Engineering</label>
+                <label><input type="checkbox"> Marketing</label>
+                <label><input type="checkbox"> Operations</label>
+                <a href="#" class="show-more">+ Show more</a>
+            </div>
+
+            <div class="filter-group">
+                <h4>Job Type</h4>
+                <label><input type="checkbox"> Full-time</label>
+                <label><input type="checkbox"> Part-time</label>
+                <label><input type="checkbox"> Contract</label>
+                <label><input type="checkbox"> Internship</label>
+                <a href="#" class="show-more">+ Show more</a>
+            </div>
+
+            <div class="filter-group">
+                <h4>Location</h4>
+                <label><input type="checkbox"> Quatre Bornes</label>
+                <label><input type="checkbox"> Port Louis</label>
+                <label><input type="checkbox"> Curepipe</label>
+                <label><input type="checkbox"> Phoenix</label>
+                <a href="#" class="show-more">+ Show more</a>
+            </div>
+
+            <div class="filter-group">
+                <h4>Salary Range</h4>
+                <label><input type="checkbox"> Rs20k-Rs50k</label>
+                <label><input type="checkbox"> Rs60k-Rs90k</label>
+                <label><input type="checkbox"> Rs100k-Rs120k</label>
+                <label><input type="checkbox"> Rs130k+</label>
+                <a href="#" class="show-more">+ Show more</a>
+            </div>
+        </aside>
+
+<main class="job-listings" id="jobs-list">
+    <!-- Jobs will load here dynamically -->
+<div class="show-more-container">
+    <button class="btn-show-more-jobs">Show More</button>
+</div>
+</main>
+<script src="script.js"></script>
+<script>
+  loadJobs();
+</script>
+</body>
+</html>
